@@ -1,0 +1,24 @@
+---
+title: 2026圣诞节活动——礼物交换
+layout: post
+date: 2026-12-15 17:30:00 -0700
+category: 活动
+---
+
+今年已经是BGM NA群传统活动——圣诞节礼物交换举行的第八年了。今年一共有16名群友参加。
+
+下面分享一些群友收到的礼物，群友返图后会陆续更新~
+
+## Sinxccc
+
+![](https://p.sda1.dev/36/aa471b0d176e421228e5f7d049af16e5/image.png)
+
+> 感谢群友的全年龄礼物（但是我还是发里群吧
+
+## Hoi Lin
+
+![](https://p.sda1.dev/36/e790676cda278d40cb8bcf7953245902/image.png)
+
+![](https://p.sda1.dev/36/1d7af7e694791188bda5981b1aa7f8cf/image.png)
+
+> 感谢来自不具名群友的大量小道具）
