@@ -22,3 +22,9 @@ category: 活动
 ![](https://p.sda1.dev/36/1d7af7e694791188bda5981b1aa7f8cf/image.png)
 
 > 感谢来自不具名群友的大量小道具）
+
+## JP
+
+![](https://p.sda1.dev/36/4c102d808ee3cf8ebb926709f9f00906/image.png)
+
+> 感谢群友的户外蜡烛礼物
