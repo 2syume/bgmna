@@ -54,3 +54,15 @@ category: 活动
 > 收到了羣友的禮物
 >
 > 是alarmo
+
+## bodayw
+
+![](https://p.sda1.dev/36/30e39a8ca345e8d3838a426d76735570/image.png)
+
+> 感谢企鹅物流的圣诞老包（？）亲自送来的内容丰富的礼物！
+
+## `(*｀へ´*)`
+
+![](https://p.sda1.dev/36/ea830d50b2df31eb62901adb153f99be/image.png)
+
+> 收到了！好久没拼乐高了（
