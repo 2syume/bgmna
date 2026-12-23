@@ -44,3 +44,13 @@ category: 活动
 > 收到了群友的礼物! 是へちま老师我好了.jpg
 >
 > 又是群友漂洋过海寄来的🥹感谢 会珍惜的!
+
+## Alan
+
+![](https://p.sda1.dev/36/adeefc4a7de92e3798f9e1731e9b8719/image.png)
+
+![](https://p.sda1.dev/36/ab82439b04983f805d7f926b2821a344/image.png)
+
+> 收到了羣友的禮物
+>
+> 是alarmo
