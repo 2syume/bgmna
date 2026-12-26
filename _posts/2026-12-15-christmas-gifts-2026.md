@@ -66,3 +66,9 @@ category: 活动
 ![](https://p.sda1.dev/36/ea830d50b2df31eb62901adb153f99be/image.png)
 
 > 收到了！好久没拼乐高了（
+
+## evil cat
+
+![](https://p.sda1.dev/36/ddddc4f7f419bf307fbcf6df42b9f1d5/image.png)
+
+> 收到群友寄来的圣诞礼物了！好丰盛好棒！
